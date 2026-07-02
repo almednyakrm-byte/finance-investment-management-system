@@ -1,0 +1,38 @@
+{
+  "project_name": "نظام إدارة التمويل والاستثمار",
+  "project_type": "financial_management_system",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "مالية",
+    "استثمارات",
+    "مشاريع"
+  ],
+  "pages": [
+    "dashboard",
+    "login",
+    "register",
+    "list_financials",
+    "list_investments",
+    "list_projects",
+    "create_project",
+    "edit_project"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "dashboard",
+      "list_financials",
+      "list_investments"
+    ],
+    "admin": [
+      "dashboard",
+      "list_financials",
+      "list_investments",
+      "create_project",
+      "edit_project"
+    ]
+  }
+}
